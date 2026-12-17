@@ -1,5 +1,9 @@
-# Skjermdeling og foreldrekontroll for Windows
+# Cubward for Windows
 
-Her ligger installasjonsfilene. Last ned **Skjermdeling-Setup.exe** fra [siste utgivelse](https://github.com/Serenisoft/cubward-releases/releases/latest). Krever Windows x64 og administratorrettigheter.
+**[Last ned Cubward for Windows](https://github.com/Serenisoft/cubward-releases/releases/latest/download/Cubward-Setup.exe)**
 
-Installerte apper henter nye versjoner herfra av seg selv. `latest.json` beskriver siste versjon, og `latest.json.sig` er signaturen appen kontrollerer før noe installeres.
+Bruk samme installasjonsfil på begge PC-ene. Velg **Barnets PC** eller **Foreldre-PC** når du installerer for første gang. Du trenger Windows x64 og administratorrettigheter.
+
+Ved oppgradering beholder du rollen og tilkoblingene dine. Barneappen henter oppdateringer automatisk og kontrollerer signaturen før installasjon. I foreldreappen kan du klikke på versjonsnummeret for å se etter oppdateringer.
+
+[Se hva som er nytt](https://github.com/Serenisoft/cubward-releases/releases/latest)
